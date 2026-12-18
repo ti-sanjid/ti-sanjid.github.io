@@ -1624,6 +1624,18 @@ ul {
   transform: scale(1.06);
 }
 
+.project-img--plot {
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+}
+
+.project-img--plot img {
+  object-fit: contain;
+}
+
 .project-img--ml {
   background: radial-gradient(circle at 20% 20%, hsla(172, 100%, 24%, 0.55) 0%, transparent 55%),
               radial-gradient(circle at 80% 80%, hsla(45, 100%, 72%, 0.22) 0%, transparent 50%),
