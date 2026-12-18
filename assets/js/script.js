@@ -308,6 +308,14 @@ if (navBrand) {
   });
 }
 
+const pageLinks = document.querySelectorAll("[data-page-link]");
+for (let i = 0; i < pageLinks.length; i++) {
+  pageLinks[i].addEventListener("click", function (event) {
+    event.preventDefault();
+    activatePage(this.dataset.pageLink);
+  });
+}
+
 
 
 

@@ -635,6 +635,20 @@ main {
   margin-top: 0;
 }
 
+.about-inline-link {
+  display: inline;
+  color: var(--white-1);
+  font-size: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color var(--transition-1);
+}
+
+.about-inline-link:hover,
+.about-inline-link:focus-visible {
+  color: #60a5fa;
+}
+
 .about-content {
   display: flow-root;
   margin-bottom: 6px;
